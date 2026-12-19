@@ -1,0 +1,17 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 2rem;
+}
+label {
+  display: block;
+  margin-top: 1rem;
+}
+input, select, button {
+  margin-top: 0.5rem;
+}
+pre {
+  background: #111;
+  color: #0f0;
+  padding: 1rem;
+  overflow-x: auto;
+}

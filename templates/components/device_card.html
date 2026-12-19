@@ -1,0 +1,24 @@
+<div
+  id="card-{{ device.name }}"
+  data-search="{{ (device.name ~ ' ' ~ device.ip ~ ' ' ~ device.category ~ ' ' ~ device.status)|lower }}"
+  class="device-card bg-white p-5 rounded-lg shadow border {{ 'border-red-400 bg-red-50/30' if device.status == 'down' else 'border-gray-200' }} transition-colors duration-300"
+>
+    <div class="flex justify-between items-center mb-3">
+      <h3 class="text-xl font-bold text-gray-900">{{ device.name }}</h3>
+      <span id="status-{{ device.name }}" class="{{ 'bg-green-100 text-green-800' if device.status == 'up' else 'bg-red-100 text-red-800' }} text-xs px-2.5 py-0.5 rounded font-medium">
+        {{ 'Online' if device.status == 'up' else 'Offline' }}
+      </span>
+    </div>
+
+    <div class="space-y-1.5 text-sm text-gray-700">
+      <p><span class="font-semibold">IP:</span> <span id="ip-{{ device.name }}">{{ device.ip }}</span></p>
+      <p><span class="font-semibold">CPU:</span> <span id="cpu-{{ device.name }}">{{ device.cpu or '--' }}</span></p>
+      <p><span class="font-semibold">Memory:</span> <span id="mem-{{ device.name }}">{{ device.memory or '--' }}</span></p>
+      <p><span class="font-semibold">Interfaces Down:</span> <span id="ifdown-{{ device.name }}">{{ device.interfaces_down if device.interfaces_down is not none else '--' }}</span></p>
+      <p><span class="font-semibold">Uptime:</span> <span id="uptime-{{ device.name }}">{{ device.uptime or '--' }}</span></p>
+    </div>
+
+    <button class="w-full mt-4 bg-slate-500 hover:bg-slate-600 text-white py-2 rounded-md font-medium">
+      {{ device.name }} Details
+    </button>
+  </div>

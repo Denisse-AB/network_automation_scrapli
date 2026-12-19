@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+{% include "components/header.html" %}
+<div class="flex justify-end m-5 gap-2 my-2 text-xs text-gray-500">
+  <span id="live-dot" class="h-2.5 w-2.5 rounded-full bg-green-500"></span>
+  <span id="poll-status">Live • Syncing</span>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 m-4">
+  {% for device in devices %}
+    {% include "components/device_card.html" %}
+  {% endfor %}
+</div>
+
+<script src="{{ url_for('static', filename='js/live_polling.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/device_search.js') }}" defer></script>
+{% endblock %}
