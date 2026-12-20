@@ -1,0 +1,32 @@
+# This is an example YAML file for defining network devices authentication.
+Routers:
+  R1:
+    auth_username: 
+    auth_password: 
+    auth_secondary: 
+    auth_strict_key: 
+    platform: 
+  R2:
+    host: 
+    auth_username: 
+    auth_password: 
+    auth_secondary: 
+    auth_strict_key: 
+    platform: 
+
+Switches:
+  SW1:
+    host: 
+    auth_username: 
+    auth_password: 
+    auth_secondary: 
+    auth_strict_key: 
+    platform: 
+  SW2:
+    host: 
+    auth_username: 
+    auth_password: 
+    auth_secondary: 
+    auth_strict_key: 
+    platform:      
+    
