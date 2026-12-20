@@ -17,7 +17,7 @@
       <p><span class="font-semibold">Interfaces Down:</span> <span id="ifdown-{{ device.name }}">{{ device.interfaces_down if device.interfaces_down is not none else '--' }}</span></p>
       <p><span class="font-semibold">Uptime:</span> <span id="uptime-{{ device.name }}">{{ device.uptime or '--' }}</span></p>
     </div>
-
+    <!-- TODO: Develop the clickable button -->
     <button class="w-full mt-4 bg-slate-500 hover:bg-slate-600 text-white py-2 rounded-md font-medium">
       {{ device.name }} Details
     </button>
